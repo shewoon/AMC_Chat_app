@@ -18,8 +18,8 @@ class MessageBubble extends StatelessWidget {
         padding: EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: message.isUserMessage
-              ? Colors.pink[1000]
-              :Colors.grey[2000],
+              ? Colors.tealAccent[200]
+              : Colors.orange[200],
           borderRadius: BorderRadius.circular(40),
         ),
         child: Text(message.text, style: TextStyle(fontSize: 19)),
